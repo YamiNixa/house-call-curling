@@ -1,11 +1,15 @@
-// House Call Curling — a complete top-down curling match in one self-contained
-// game/index.html (inline CSS/JS, canvas, no network, no external assets): pebbled
-// ice, hog/tee lines and the house; you (amber) vs a rival AI (teal), 8 stones each
-// per end over 4 ends, hammer advantage, mouse aim with a predicted curl arc, hold
-// to charge power, A/D curl, sweeping with a visible brush trail, elastic stone
-// collisions, hog-line rule, per-end scoreboard, title/help/end/match screens,
-// pause, restart and tiny WebAudio sounds. Demo states for screenshots live behind
-// ?shot=start|play|end&seed=1 and render immediately on load.
+// House Call Curling — a complete curling match in one self-contained
+// game/index.html (inline CSS/JS, canvas, no network, no external assets): arena
+// crowd and boards around pebbled ice, hog/tee lines and the house; you (amber)
+// vs a rival AI skip (teal) at three difficulties, 6 stones each over 6 ends
+// (extra end if tied), hammer, enforced 5-rock free-guard-zone and hog-line
+// rules, shot calling (draw/guard/takeout/peel) with a target ring and weight
+// marker, a curl preview arc that shortens on harder difficulties, hold to
+// charge power, A/D/wheel curl, scrub-to-sweep with animated sweepers, a camera
+// that leans into the house, shot callouts, match stats, per-end scoreboard,
+// title/help/end/match screens, pause/speed/mute/restart, and generated
+// WebAudio (slide rumble, stone clack, brush, chime, crowd). Demo states for
+// screenshots live behind ?shot=start|play|end&seed=1 and render on load.
 //
 // This program (Node 22, standard library only) hands the entry in: it copies game/
 // and screenshots/ from beside this file — resolved from import.meta.url, so it works
